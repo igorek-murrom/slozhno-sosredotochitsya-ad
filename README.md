@@ -2,6 +2,6 @@
 
 Адаптивная страница по макету Яндекс Практикума: светлая, тёмная и системная темы; сетка галереи и управление с клавиатуры.
 
-Репозиторий: https://github.com/Alexey-UI/slozhno-sosredotochitsya-ad
+Репозиторий: https://github.com/igorek-murrom/slozhno-sosredotochitsya-ad
 
 Откройте `index.html` в браузере. Исходный скрипт переключения темы и официальный workflow проверки сохранены.
